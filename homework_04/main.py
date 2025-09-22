@@ -3,7 +3,7 @@
 # абстракции — через NotImplementedError
 
 class Storage:
-    """Абстракция хранилища."""
+    """Абстракция хранилищ."""
     def save(self, path, bytes_or_stream):
         raise NotImplementedError
     def load(self, path):
